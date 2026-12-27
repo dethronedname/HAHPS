@@ -6,7 +6,7 @@ authors:
   - family-names: "Yang"
     given-names: "Zhengxiao"
 version: "r241"
-repository-code: "https://github.com/dethronedname/HAHPS-research"
+repository-code: "https://github.com/dethronedname/HAHPS"
 abstract: >-
   An archival research prototype with a chain-model example, callback-based
   stepping maps and an offline replay of two historical numerical studies.
