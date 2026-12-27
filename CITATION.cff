@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the software and specify the experiment and tolerance used."
+title: "HAHPS: Hardware-Aware Hamiltonian Program Synthesis"
+type: software
+authors:
+  - family-names: "Yang"
+    given-names: "Zhengxiao"
+version: "r241"
+repository-code: "https://github.com/dethronedname/HAHPS-research"
+abstract: >-
+  An archival research prototype with a chain-model example, callback-based
+  stepping maps and an offline replay of two historical numerical studies.
